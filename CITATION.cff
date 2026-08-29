@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use TCPP, please cite the accompanying preprint."
+title: "TCPP: Exact Out-of-Core Inference for Large Dense LLMs"
+authors:
+  - family-names: "Garrot"
+    given-names: "Cyril"
+type: software
+license: MIT
